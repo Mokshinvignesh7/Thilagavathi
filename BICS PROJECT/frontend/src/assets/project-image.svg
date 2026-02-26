@@ -1,0 +1,15 @@
+<svg width="320" height="180" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a9396"/>
+      <stop offset="100%" stop-color="#005f73"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="180" rx="16" fill="url(#bg)"/>
+  <circle cx="64" cy="54" r="24" fill="#94d2bd" opacity="0.85"/>
+  <circle cx="256" cy="126" r="30" fill="#ee9b00" opacity="0.7"/>
+  <path d="M38 120h244" stroke="#def5ff" stroke-width="2" opacity="0.6"/>
+  <path d="M52 94l34-20 30 16 44-28 28 20 36-14 44 24" stroke="#def5ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="24" y="154" fill="#ffffff" font-family="Segoe UI, Tahoma, sans-serif" font-size="20" font-weight="700">TaskFlow</text>
+  <text x="126" y="154" fill="#def5ff" font-family="Segoe UI, Tahoma, sans-serif" font-size="12">Project Image</text>
+</svg>

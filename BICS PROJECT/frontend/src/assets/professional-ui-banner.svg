@@ -1,0 +1,34 @@
+<svg width="900" height="620" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Professional project illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d3b66"/>
+      <stop offset="100%" stop-color="#0a9396"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e6f4f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="24" fill="url(#bg)"/>
+  <circle cx="760" cy="110" r="70" fill="#94d2bd" opacity="0.25"/>
+  <circle cx="130" cy="520" r="90" fill="#ee9b00" opacity="0.22"/>
+
+  <rect x="80" y="90" width="740" height="440" rx="18" fill="#073b4c" opacity="0.6"/>
+  <rect x="120" y="130" width="350" height="180" rx="14" fill="url(#card)"/>
+  <rect x="145" y="160" width="210" height="14" rx="7" fill="#005f73"/>
+  <rect x="145" y="190" width="290" height="10" rx="5" fill="#7ea7b0"/>
+  <rect x="145" y="214" width="250" height="10" rx="5" fill="#7ea7b0"/>
+  <rect x="145" y="238" width="180" height="10" rx="5" fill="#7ea7b0"/>
+  <rect x="145" y="264" width="120" height="24" rx="12" fill="#0a9396"/>
+
+  <rect x="500" y="130" width="280" height="280" rx="16" fill="#ffffff" opacity="0.96"/>
+  <rect x="528" y="164" width="160" height="12" rx="6" fill="#005f73"/>
+  <rect x="528" y="196" width="220" height="10" rx="5" fill="#9db6bd"/>
+  <rect x="528" y="220" width="180" height="10" rx="5" fill="#9db6bd"/>
+  <rect x="528" y="250" width="220" height="36" rx="8" fill="#e6f4f7"/>
+  <rect x="528" y="296" width="220" height="36" rx="8" fill="#e6f4f7"/>
+  <rect x="528" y="342" width="220" height="36" rx="8" fill="#e6f4f7"/>
+
+  <text x="120" y="560" fill="#ffffff" font-family="Segoe UI, Tahoma, sans-serif" font-size="34" font-weight="700">TaskFlow Workspace</text>
+  <text x="120" y="590" fill="#d2ecf1" font-family="Segoe UI, Tahoma, sans-serif" font-size="18">Professional Workflow and Team Operations</text>
+</svg>
